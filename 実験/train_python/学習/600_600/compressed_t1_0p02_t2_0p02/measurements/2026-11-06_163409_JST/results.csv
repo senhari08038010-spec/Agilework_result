@@ -1,0 +1,3 @@
+format,dimension,threshold,parameter_bytes,dense_parameter_bytes,compression_ratio_percent,mean_inference_us,mse_rgb_0_255,flash_bytes,static_ram_bytes
+coo,600,0.02,12911,1459212,0.884793,915.0898,103.18518518518519,68648,19684
+csr,600,0.02,13877,1459212,0.950993,1016.2392,103.18518518518519,69632,20652

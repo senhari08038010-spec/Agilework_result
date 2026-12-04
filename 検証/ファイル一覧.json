@@ -1,0 +1,2660 @@
+{
+  "source_snapshot_commit": "0446b8663190237bfd36df734d811e808b248883",
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 80,
+      "sha256": "40d5af6e9e8ad861408e8fe7f1ddb978d02c2439e1df11d1dddd5c6979cb4813"
+    },
+    {
+      "path": "scripts/verify_results.py",
+      "bytes": 5543,
+      "sha256": "624f9934324c0923461c137866de64f7f842ee789bcbf82cf6fdd377bd31fcff"
+    },
+    {
+      "path": "実験/MSE測定/mse_calculator.html",
+      "bytes": 7008,
+      "sha256": "37a6d9e935cdfa7e6ecf495bea9b46ae5ea9701aaed8caea9ba91d683fda968e"
+    },
+    {
+      "path": "実験/MSE測定/reference_3x3.ppm",
+      "bytes": 106,
+      "sha256": "4f58e236c2e114ed64e6e4128b94265ea66de1ee23413a7ef8b6a3c999f2ff14"
+    },
+    {
+      "path": "実験/dimention_40/40_dimention_before.ppm",
+      "bytes": 102,
+      "sha256": "aef4bbf02c893cd55ca2faee519486b27311c804276259ba551d7c5a0714b562"
+    },
+    {
+      "path": "実験/model_parameters.h",
+      "bytes": 10187,
+      "sha256": "d389fc55dd1f305d16e3ddfa7b929383a20dcd86dd9327954f5765c736cd36e8"
+    },
+    {
+      "path": "実験/reference_image1.ppm",
+      "bytes": 120,
+      "sha256": "845e88f31b1f108539a6e1043ab4666823b07210c58f36c2056699e843e36bd2"
+    },
+    {
+      "path": "実験/scanner_coo/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo/model_parameters.h",
+      "bytes": 10029,
+      "sha256": "1eceda438d28e764a6c56b5bb9ab5f2026e9b225a9592e8945b4f813dddaf9b4"
+    },
+    {
+      "path": "実験/scanner_coo/scanner_coo.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_100/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_100/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_100/model_parameters.h",
+      "bytes": 12695,
+      "sha256": "39aa3babb7474db4d22e661cadaf3b56b16a803fcbd6f852c7621285ba3c1168"
+    },
+    {
+      "path": "実験/scanner_coo_100/scanner_coo_100.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_200/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_200/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_200/model_parameters.h",
+      "bytes": 21400,
+      "sha256": "3816f9868261f377e6e2b1a22ea22803cd19b210b05cf424fbe19adc6c52054e"
+    },
+    {
+      "path": "実験/scanner_coo_200/scanner_coo_200.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_300/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_300/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_300/model_parameters.h",
+      "bytes": 30248,
+      "sha256": "a89b3c6dbc82586a2257ccceae6be3da375afcb2706a4889aa7f0fc28c0ce1b4"
+    },
+    {
+      "path": "実験/scanner_coo_300/scanner_coo_300.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_400/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_400/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_400/model_parameters.h",
+      "bytes": 38912,
+      "sha256": "21f3b58e016a32c6a9b34a54fd13d5aa10b9ad80ac8e5622802fd44ec20e18c8"
+    },
+    {
+      "path": "実験/scanner_coo_400/scanner_coo_400.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_500/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_500/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_500/model_parameters.h",
+      "bytes": 46586,
+      "sha256": "641527b6519f75c2fb9760e7f2d77b4a07a04ae9cc613c142bcb83a5ed283d36"
+    },
+    {
+      "path": "実験/scanner_coo_500/scanner_coo_500.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_600/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_600/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_600/model_parameters.h",
+      "bytes": 55336,
+      "sha256": "42a83aabc69af9a53560eb8ac69bc8782e86ebb935b6acc7772af83366715a21"
+    },
+    {
+      "path": "実験/scanner_coo_600/scanner_coo_600.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_700/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_700/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_700/model_parameters.h",
+      "bytes": 135152,
+      "sha256": "c4d6c8d7a77d29c12fee10f385d0a827ae6a267bbdacfc1c541c4ef3e9aa9f57"
+    },
+    {
+      "path": "実験/scanner_coo_700/scanner_coo_700.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_800/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_800/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_800/model_parameters.h",
+      "bytes": 72376,
+      "sha256": "17a5d92e951603073b55ab059a1f53e7f51063b500b97230f6b5558ad7da733f"
+    },
+    {
+      "path": "実験/scanner_coo_800/scanner_coo_800.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_coo_900/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_coo_900/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_coo_900/model_parameters.h",
+      "bytes": 80969,
+      "sha256": "0b9c5596284d3875b7cd8147dbb50db58b87e4963ec8b246d872aedcbaed93d9"
+    },
+    {
+      "path": "実験/scanner_coo_900/scanner_coo_900.ino",
+      "bytes": 3812,
+      "sha256": "689622777fde1017dd3a08b5e46ead51519d062167372d140eff79eb26adeb81"
+    },
+    {
+      "path": "実験/scanner_csr/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr/model_parameters.h",
+      "bytes": 14096,
+      "sha256": "a03ea8f3fab978afc86a0982792bc7e458298cbd4cf2e2f4af03062b9fc6e6c3"
+    },
+    {
+      "path": "実験/scanner_csr/scanner_csr.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_100/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_100/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_100/model_parameters.h",
+      "bytes": 13084,
+      "sha256": "13d8fbff361cd697bdb06d4b6de8cabdbba44c1f2f519e99788d8b8b03d48891"
+    },
+    {
+      "path": "実験/scanner_csr_100/scanner_csr_100.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_200/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_200/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_200/model_parameters.h",
+      "bytes": 22541,
+      "sha256": "5aca643091dc971f74291ec806f2b50231a6613bf2d426d0455502d28acd2c1a"
+    },
+    {
+      "path": "実験/scanner_csr_200/scanner_csr_200.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_300/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_300/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_300/model_parameters.h",
+      "bytes": 32049,
+      "sha256": "9f79a9b752126339c9ebbeb0ac62f140063cee8db9e295efdb6dbfc5c07f337a"
+    },
+    {
+      "path": "実験/scanner_csr_300/scanner_csr_300.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_400/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_400/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_400/model_parameters.h",
+      "bytes": 41704,
+      "sha256": "8c8171c1acbdc9b512dcdd4125d43cd464d187303aead8413ed53e19584c63e4"
+    },
+    {
+      "path": "実験/scanner_csr_400/scanner_csr_400.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_500/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_500/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_500/model_parameters.h",
+      "bytes": 50408,
+      "sha256": "38412a189304f0ef4698a9bba50014064644db4d516fa4708fedde70ae82f466"
+    },
+    {
+      "path": "実験/scanner_csr_500/scanner_csr_500.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_600/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_600/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_600/model_parameters.h",
+      "bytes": 59656,
+      "sha256": "05ea59fc667560bb51e0c6748466ce4f119b8222e86874db39d3f6a301d48f63"
+    },
+    {
+      "path": "実験/scanner_csr_600/scanner_csr_600.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_700/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_700/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_700/model_parameters.h",
+      "bytes": 127923,
+      "sha256": "483d378479246e155995a33bdc11c03a06555b5cb12990478a9bb75c9c2aeb99"
+    },
+    {
+      "path": "実験/scanner_csr_700/scanner_csr_700.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_800/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_800/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_800/model_parameters.h",
+      "bytes": 78768,
+      "sha256": "dccce80a6c5e927cba34f37323c86f7140c59c61021ffcfca1d8db6bcb8bb0e0"
+    },
+    {
+      "path": "実験/scanner_csr_800/scanner_csr_800.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_csr_900/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_csr_900/measurement.h",
+      "bytes": 9198,
+      "sha256": "535e821378d403afd342813e75ef6ece31b431eb02a5afdd4d4a955f2b531132"
+    },
+    {
+      "path": "実験/scanner_csr_900/model_parameters.h",
+      "bytes": 88001,
+      "sha256": "55ca2a5f858cc69a269e39506fb4c80ae701a4d883652ca915bd309cde7b3330"
+    },
+    {
+      "path": "実験/scanner_csr_900/scanner_csr_900.ino",
+      "bytes": 3982,
+      "sha256": "96c285c1988af5150e5ba5fa4fce3890d843aad95f687b0e94a3a98ba3888cc9"
+    },
+    {
+      "path": "実験/scanner_ver2/before_1669_59.ppm",
+      "bytes": 102,
+      "sha256": "6bd1718ec448ed6760ba9886acc862f1be3a46be88380c4159f3203632de5da2"
+    },
+    {
+      "path": "実験/scanner_ver2/scanner_ver2.ino",
+      "bytes": 6905,
+      "sha256": "8affbdbb76fe5d3dc492852eac9cbe21107a95c8e9c74fd97db5fb88c8a75af2"
+    },
+    {
+      "path": "実験/scanner_ver3/evaluation_data.h",
+      "bytes": 878,
+      "sha256": "5eef2e1829cb9283b1987a9f597a55f0fdade69c60c3020cd0c53c24b8f8109b"
+    },
+    {
+      "path": "実験/scanner_ver3/measurement.h",
+      "bytes": 7088,
+      "sha256": "2450bf56a6e6e689002db7cad6333e42209decb659ff1c245c2aa6e16b97df07"
+    },
+    {
+      "path": "実験/scanner_ver3/model_parameters.h",
+      "bytes": 79634,
+      "sha256": "96bf967cfafd9037c5a7ea57f6ec4fe34c01da292988d391ba96f8d6d3cc07a4"
+    },
+    {
+      "path": "実験/scanner_ver3/scanner_ver3.ino",
+      "bytes": 9324,
+      "sha256": "eb8d53f4a5c032d0d140e69e30b238583f7baaebf7acb773e39a6d2fce88ff6a"
+    },
+    {
+      "path": "実験/train_python/compress_weights.py",
+      "bytes": 15733,
+      "sha256": "58fe7118c481a2d113723c510e2a769ab01e0cd9ac0ed21c411dcb7a1723a2ce"
+    },
+    {
+      "path": "実験/train_python/img/reference_image1_cmyk_large.png",
+      "bytes": 4317,
+      "sha256": "3d9c0af643791e2876be390ac73e96c290a29ae760423dbf07ebea23d5d71537"
+    },
+    {
+      "path": "実験/train_python/img/reference_image2_cmyk_large.png",
+      "bytes": 125490,
+      "sha256": "e64dfbcb229414ba9bf5a769d00c97235a1c7e933fcba402d3cf6d8301339536"
+    },
+    {
+      "path": "実験/train_python/model_parameters.h",
+      "bytes": 79634,
+      "sha256": "96bf967cfafd9037c5a7ea57f6ec4fe34c01da292988d391ba96f8d6d3cc07a4"
+    },
+    {
+      "path": "実験/train_python/normalize_rgb.py",
+      "bytes": 2338,
+      "sha256": "bb2f206864d6addfa06b99963c6703f01db92997b0094fbc5f456f5eec0d0ae5"
+    },
+    {
+      "path": "実験/train_python/requirements.txt",
+      "bytes": 2354,
+      "sha256": "06408b6b7774ec394de2158dc4151cb92d174c93c2a7f9b5ecc5e88deb7fc5fa"
+    },
+    {
+      "path": "実験/train_python/test_week3.ppm",
+      "bytes": 103,
+      "sha256": "bc140cf6e6702f818bc2ec8c41fd33fca109a606c667ccfb8a853691c1b2c4bd"
+    },
+    {
+      "path": "実験/train_python/train_L1_normalization.ipynb",
+      "bytes": 11312,
+      "sha256": "f3bb8e4cd1648cde880161eb8d4d96557d70a831d2a6278420926733f196cafb"
+    },
+    {
+      "path": "実験/train_python/week3_6_6.ppm",
+      "bytes": 412,
+      "sha256": "2edd5e21ca9ee1bf17645ca57057318cf20c27e59c439132af48e1f754c00ffa"
+    },
+    {
+      "path": "実験/train_python/week3_6_6_normalized.csv",
+      "bytes": 1448,
+      "sha256": "ea8df4bb6fe0ef2b59e25a5918c8f9be1b46e578361446b1bf66a02e9528b811"
+    },
+    {
+      "path": "実験/train_python/week3_6_6_normalized_X.py",
+      "bytes": 1861,
+      "sha256": "ebb76852655484ffb81018a6d3624e712b3282a64349f4b3bf6847ab0324d9c7"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/README.md",
+      "bytes": 2751,
+      "sha256": "85f5483249c233a04c4f39c5f21be3579d7f8e635511f3e51af30067e6a7331a"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/README.md",
+      "bytes": 1794,
+      "sha256": "24762b1b71bb58da67bf3318c879b186060f5206c30284a2c617d569a476c071"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/compression_report.json",
+      "bytes": 5428,
+      "sha256": "1b1e4ef19eb2ebb8d9f4c19fe6a8ec293caba9e1effd97961efd619cfdf6554e"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/coo/100_100_coo.ppm",
+      "bytes": 107,
+      "sha256": "0c941e050a597ab75b2dba23e4e726e944c33d43bf6e28fc2ad4761f07824372"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "f573e3f8cee2ec6b55c18a6106967381b97a2fc3990d6fe78c183363a2bea6d6"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/coo/model_parameters.h",
+      "bytes": 13894,
+      "sha256": "f0deb0effbd4eb263fbec65fb915ce1fd31a0d2dbfd41cb8458163e184ed7587"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/csr/100_100_csr.ppm",
+      "bytes": 107,
+      "sha256": "0c28e95269d2f393f11703e6c09fa5f907aa2f2e60e0b1b5bd05335ecb236889"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "4ad2c02cad5095cff00546485f975c055473d4ce166037045c2e6062944407e0"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/csr/model_parameters.h",
+      "bytes": 14096,
+      "sha256": "a03ea8f3fab978afc86a0982792bc7e458298cbd4cf2e2f4af03062b9fc6e6c3"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/README.md",
+      "bytes": 3111,
+      "sha256": "cbf84bf9cad0c49654caa64ce7ce117cdce1159ed896b2b5c24a819641169c62"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "865af26c9ecaa398edb52bc35e6ded53779ac1f5e8814b3244e0fb139d965d15"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/coo/coo_100_t0p005.ppm",
+      "bytes": 107,
+      "sha256": "247d259d3dafc0571055c750d6606264478e7f4bc49323af8dba7d8b2452b79f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/coo/measurement.json",
+      "bytes": 2813,
+      "sha256": "b4759b9e9d95d9d93e2569567eb082f1ff7a79a09e19ce050119e2f9a0a9cf41"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/coo/serial_info.txt",
+      "bytes": 808,
+      "sha256": "2d559a9e1da7fda006d9d4b910385e89a37f6861c80106cc522d3c8c1649a342"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/coo/serial_measurement.txt",
+      "bytes": 1185,
+      "sha256": "a1aa207157645384473bcba824e27c6dc863413291ac1ffe37db316b4325b18e"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "89e277ad679e11e071e2b4d1e74d8f05508a337afdcd7b2b072c1bdc9a8fc881"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/csr/csr_100_t0p005.ppm",
+      "bytes": 107,
+      "sha256": "247d259d3dafc0571055c750d6606264478e7f4bc49323af8dba7d8b2452b79f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/csr/measurement.json",
+      "bytes": 2808,
+      "sha256": "040f3f49243c634cd1c4633c99e68122b75e20c93bae3b269816a76a8f3c043f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/csr/serial_info.txt",
+      "bytes": 808,
+      "sha256": "df4fcb8ad4f32912f4eabf50149e652b4d8d5c2e36d5caa09c0f5d80a5a9691d"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/csr/serial_measurement.txt",
+      "bytes": 1185,
+      "sha256": "064a5034570816d0055ac267f2546e69126958cf95c8e22bf7598a31e7fb641a"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/results.csv",
+      "bytes": 349,
+      "sha256": "6d4c5a02707ee053d3fb9812ca2f454ba7d1f4a1596cb2f9432975e57d6c3fcb"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_144257_JST/results.json",
+      "bytes": 6571,
+      "sha256": "cd4c0d31b326ad46dd1a616e1c511c0c46ae1a993aa4f26649c392a594e0fd90"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p005_t2_0p005/validation_report.json",
+      "bytes": 1602,
+      "sha256": "406fe58bf3dd4b8fca90faf34e866932b203f75712de43eb8ce27c7c7ee5b486"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/README.md",
+      "bytes": 1473,
+      "sha256": "e9c7ab2a734a4376b30ca5e422086afabf52c3179e4f5bda9f53ee322d68078a"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/compression_report.json",
+      "bytes": 5413,
+      "sha256": "eecf0380e55845ccb04692a94cf6d29c27fbb369406221a264aeef122e570dba"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/coo/model_parameters.h",
+      "bytes": 13016,
+      "sha256": "40b58b1081a620c204fcb8809270da0dfb012c7bf58e9c8a4ab217b7b38ac862"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/csr/model_parameters.h",
+      "bytes": 13355,
+      "sha256": "c1bccb002e0976b38f762441864332adbf896c1cd647f69e18074fba16efc344"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/README.md",
+      "bytes": 1487,
+      "sha256": "6bee499c1500454a6dd44b92c1947b3f0c301307f757266db9b164893c8f4ebd"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "59b888a175e457e35270e08a4948e6c445eda144b2374f43bc4d912641e08b97"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "9eb9425d21787332c80554207aa36ec7027e4e191c2ee7e55795b4089cd84a71"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/coo_100_t0p01.ppm",
+      "bytes": 108,
+      "sha256": "f0e08e8fa32be18ed38855bbeeeec31e6b9e5359d08fa33e28c1f75a739c3009"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/measurement.json",
+      "bytes": 2787,
+      "sha256": "5fc02f2dcac8403e41d10fe569a59122d19de6065f96fa2415bd51bb653f4b1c"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/serial_info.txt",
+      "bytes": 807,
+      "sha256": "ae1f9162c49a61da03c5fd4e1ae4e87593b696462b0cd1f563de3654f45708ac"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/coo/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "2fb47526f059d916c58a31e9dc93ca39376e9aa710c7cc0684ec99c555e8e72f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "cf25958e09f249f153b65c676933efe8cd71dc2d15145589eee75f9ca96af00c"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "0e85f986f69a230fcaf4afb63afa650e3bea3f81439e7276a6bed6091206180f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/csr_100_t0p01.ppm",
+      "bytes": 108,
+      "sha256": "f0e08e8fa32be18ed38855bbeeeec31e6b9e5359d08fa33e28c1f75a739c3009"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/measurement.json",
+      "bytes": 2781,
+      "sha256": "88236b9f509f4a7421d172e28acaed2553f3960e48ad10448b880e9b7bf3fd80"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/serial_info.txt",
+      "bytes": 807,
+      "sha256": "5204d07364aeb49cd23f2f0f5f69f33f055db9288a2d5e0db8fc3572dff9062d"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/csr/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "8f2cb2659bc471f2322d7e4b48809fcb115cf09933276c61b9d36f28a42e81f2"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_145112_JST/results.json",
+      "bytes": 6381,
+      "sha256": "eb6438eac5b5ba7d0ac5281825099f060d581f722f155376a1cb298a6cf89146"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1473,
+      "sha256": "3eedc74bd1aafe8ec1f8d2bf65f7f2a3ab041a8c24df35ac2840f520035d39b2"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5413,
+      "sha256": "05939e29deb7157b01436a8ecaedd3c1b3130647fb70fb616c7621426f0118fd"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 12868,
+      "sha256": "4027a0783b8696463152e53830d17ac71fa9bb577a1c266d3bb9ee358c46a263"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 13225,
+      "sha256": "4a0de61f27e409ea834414932748a1da002b031bbd1db1ab48a5d2adcc8ecb4f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/README.md",
+      "bytes": 1487,
+      "sha256": "9d999448aab31bc00a4570485983680f84e4c0cf2d7cc1515880ebdd05b792f3"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "9066ebfbc6e099f400d7289467f0ce1d70991450bcfe19c7d807ac00e3799a22"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "0721bdab6661825924f91a2cd88d61bbfbd332d74169a16b4459b0f1f829d921"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/coo_100_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "c28ad37e175e69363fc46e97007810913318f79d63d06815de790660206ee8c7"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/measurement.json",
+      "bytes": 2787,
+      "sha256": "285e36c29fb27820c569da7f934578ca94ba625c9493f5293a591e9dd65b4bc7"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/serial_info.txt",
+      "bytes": 807,
+      "sha256": "9886ddf772193d53d3059b9dfc16ecf338bf0659bbdd7c2e2243f3f37bc142a5"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/coo/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "a79c36ded8c859fc140b52ba22c001a62141583096d1f4c36de1dcef95995d27"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "e65fc46a551728c7737d28f9b3aff2ede4b1a8f70780481686b32a96f2e6de0b"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "58c81e9bfaa6da8a641898fef1a20715343f4048589f6b5ba154ed5b5e94ba9e"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/csr_100_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "c28ad37e175e69363fc46e97007810913318f79d63d06815de790660206ee8c7"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/measurement.json",
+      "bytes": 2786,
+      "sha256": "a8925edc5010c6ae5b9225b886b5718d9b239f53655a30bde916dda64773e1c1"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/serial_info.txt",
+      "bytes": 807,
+      "sha256": "4b8721e6604f550838591ea03b06d0f6be9c6510c863b92b3805db6961dd67bd"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/csr/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "443e9f6aab789eb0565c74b8691e2876013901e81ff68f23034f3d537b1a7f77"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_145112_JST/results.json",
+      "bytes": 6386,
+      "sha256": "4e5fbe58c7f3c58b7614cbccc82ff2740dc13a3e16d84435ab112973cca43380"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/README.md",
+      "bytes": 1473,
+      "sha256": "8614dc023d4f246034ea8f9534c18e36d20c718053305fc13e279ffb7ea954bc"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/compression_report.json",
+      "bytes": 5413,
+      "sha256": "633947e0227b0caee08efba5fc71e3b0a3eca7c417b608e37ea20e93c51cbf8f"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/coo/model_parameters.h",
+      "bytes": 12695,
+      "sha256": "39aa3babb7474db4d22e661cadaf3b56b16a803fcbd6f852c7621285ba3c1168"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/csr/model_parameters.h",
+      "bytes": 13084,
+      "sha256": "13d8fbff361cd697bdb06d4b6de8cabdbba44c1f2f519e99788d8b8b03d48891"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/README.md",
+      "bytes": 1487,
+      "sha256": "9db1516b63be1ee3a0713427fe67c3491e0d5c04f460bb2567551099231a0e77"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "e9a1a2b7c38f6cba76a35351f107ab8f48a0a7f71cf9ea82b036de66d50a9d37"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "8930eee1ec145bfd4b64cb08689197957fb65d8537322ec0049627ae700679e4"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/coo_100_t0p03.ppm",
+      "bytes": 108,
+      "sha256": "2ef80c1704704874213f77b17b93024f6c05c10373a3e068a94395be12536314"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/measurement.json",
+      "bytes": 2786,
+      "sha256": "a434bb7c3cf3f21c2cede0cf13c91b1609f799cf07f670ea694665fc256166e9"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/serial_info.txt",
+      "bytes": 807,
+      "sha256": "1f6bd8733dd6179c19e187b5491164076cdbf00f53a390b96faed190ced8915c"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/coo/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "327ce592ffec188c0da14d8ee2dbe7ece43c17d7cd0242095ab562c343f360d2"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "a7d63676b55a83d7bc1a7306bb43459b89b99918a939eb506e631015fefb0d15"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "115c5df82f92bdd1fd8ea7ea642cf17b69dceca82f7826e805d188e4bfd4ee15"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/csr_100_t0p03.ppm",
+      "bytes": 108,
+      "sha256": "2ef80c1704704874213f77b17b93024f6c05c10373a3e068a94395be12536314"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/measurement.json",
+      "bytes": 2786,
+      "sha256": "68bc1a4c1f32b61c7edb139cce6a3197f52ac8db3adc5056bf63a79e878fa1df"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/serial_info.txt",
+      "bytes": 807,
+      "sha256": "eeed3452c0342b137f8001441a3c8690611162350a7fd6c9fd17250dd24f4e05"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/csr/serial_measurement.txt",
+      "bytes": 1184,
+      "sha256": "72e4991ca916bbed6ca8ec5046acc501000f8c8dc128ddfe9ac5e281f3342993"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_145112_JST/results.json",
+      "bytes": 6385,
+      "sha256": "7f5ccfabc1e3b55ee09b877e8a610b9848a0e4fa2d37835bb378d4ce5f87a1ae"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/measurement_results_100_100.csv",
+      "bytes": 1600,
+      "sha256": "b50124a9f6c6a58ccdbbf3eba0781bf277d33c063d61bd801f7cb7c1cb9876be"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/model_parameters.h",
+      "bytes": 158069,
+      "sha256": "0e4f6f3cd21232c814ee1d9aacd28083442a641be7af672db607873cfe9becc9"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/model_state.pt",
+      "bytes": 46101,
+      "sha256": "6d908f20d56fc6362342706a67b032782255bb63b87b3fd2d27c2eda2092cd34"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/train_L1_normalization_100_100.ipynb",
+      "bytes": 23200,
+      "sha256": "32e2cb7c2e54c6a3ca2a33c27d386b9b593f6c52b37d46bb1f0ed54a973c8c9e"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/training_log.txt",
+      "bytes": 9145,
+      "sha256": "eecd881530de4ef141b1877149198634ee422f47f4a2f31dcab56f36caab679c"
+    },
+    {
+      "path": "実験/train_python/学習/100_100/training_report.json",
+      "bytes": 1281,
+      "sha256": "c01691a30d496bc56c3e555950b46afc955e38bd151e276a7e3774a6bb127ef9"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/README.md",
+      "bytes": 1028,
+      "sha256": "2f1b62b21b16407e4226a2e60b6c75f2e03cebc568e0d50b0eb9cf12987a853d"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1474,
+      "sha256": "fea3b896c705537574c01bb3e57329fc430fa0b1ebc297fd1bbe9079a9d523eb"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5419,
+      "sha256": "b0c93fd7e92793f4b821d1cae90344c7569171399b1f2e8ea18b4ccb8d9365e4"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 21400,
+      "sha256": "3816f9868261f377e6e2b1a22ea22803cd19b210b05cf424fbe19adc6c52054e"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 22541,
+      "sha256": "5aca643091dc971f74291ec806f2b50231a6613bf2d426d0455502d28acd2c1a"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/README.md",
+      "bytes": 1734,
+      "sha256": "434187cebe974e157e798de0883dc702cfad21840d151fd60efd205071718c3d"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "88cd442011044761d79b0b851258ef7fcb909469f6c3e05e6fde34a66d2d6f9c"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "c9a185329812adb0ac0a7ca4bd783b96f686e17aaab7b284774910d921edcb76"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/coo_200_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "69fb9eff439d264d30be9eb28aa20dd69fd23215d762628a7e4200b488ddaa3e"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/measurement.json",
+      "bytes": 2871,
+      "sha256": "2e94b2297c1ba0afd1df7f36ffd000c4224cb62f4209cd064999d4916ee9a460"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/serial_info.txt",
+      "bytes": 809,
+      "sha256": "9fcb8e57bf669fcd1b0f2bbcf292c04b45c2883eb2a72740ae517f3aae1c9505"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/coo/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "c829f4c10dff1cc03ffbd5399983e62034c10d1b75e3225d46b7bd232a60413d"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "c5d08abda5b13b8c2659c3dceb12c28509e37a701dc605d1d85d89dae6ea8dac"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/arduino_upload.txt",
+      "bytes": 957,
+      "sha256": "9664dbec817bd8b979345d808afc27cfcc19e0d58cf90df9baa07aa962e8cf85"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/csr_200_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "69fb9eff439d264d30be9eb28aa20dd69fd23215d762628a7e4200b488ddaa3e"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/measurement.json",
+      "bytes": 2868,
+      "sha256": "903df6a69030c5656a47ac76055213029fb3e080d73d1d171f3907fa6e2ac01b"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/serial_info.txt",
+      "bytes": 809,
+      "sha256": "df70ebdea7e6d160bfc74d84eacb94decb875ed9f5f91b28b2cef002f3c91509"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/csr/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "48e093d36e63aacce357ab3e31333015ac01d16813981c0eb892b01c7260eb28"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/results.csv",
+      "bytes": 297,
+      "sha256": "7b378b031a918dc1c376ff5fd54ea2049330a3a64770fcd4fa3d3d0e82e0b1c9"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_152928_JST/results.json",
+      "bytes": 6664,
+      "sha256": "f329e6489c2d7fb61dba7c8e646df1229804156986c4649f626a7dab1a4c74b0"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 854,
+      "sha256": "1719af713fb7be2c1f2b360fccc290003aa31d0a23b42e885d52279fdf35c540"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/model_parameters.h",
+      "bytes": 608968,
+      "sha256": "7495896761089fc30457c2b4013e31e3022f0c4a8a11e5a703704cfd99f20a66"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/model_state.pt",
+      "bytes": 169301,
+      "sha256": "4e1d0dc054f68c1165ec939878bbd76840caf6d169ab948a45d37cd1f94dcc34"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/train_200_200.py",
+      "bytes": 3250,
+      "sha256": "7f9869795cbd3f533fc36cee20c008107068b2dddc27adc9cf5dad531bf75795"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/train_L1_normalization_200_200.ipynb",
+      "bytes": 25491,
+      "sha256": "866fa1c4474631a37a72a80c47bb5594e6b1bcf2166a54f1cf9733f0eb51a660"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/training_log.txt",
+      "bytes": 9197,
+      "sha256": "19d3a9d74656d0388a7b22c953f1f69963dbd229c292d9ff7aa5ffd0e257992d"
+    },
+    {
+      "path": "実験/train_python/学習/200_200/training_report.json",
+      "bytes": 1295,
+      "sha256": "3c8b6d94731f745056952c68125eea9dd2547703d10474b68db08fc7b480baeb"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/README.md",
+      "bytes": 1028,
+      "sha256": "5f2f91346a43a8869064a0ae444c5667574a42ed563153cb8bc50f84135b2892"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1474,
+      "sha256": "a86a6bf62971e811878a0b44af76619d232472aa48e817c74c40738e52e0d30a"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5438,
+      "sha256": "2f83bf0c34084b37681bc7cc7ac30d0aa41b716d45f33161c2f21e4198a42f99"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 30248,
+      "sha256": "a89b3c6dbc82586a2257ccceae6be3da375afcb2706a4889aa7f0fc28c0ce1b4"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 32049,
+      "sha256": "9f79a9b752126339c9ebbeb0ac62f140063cee8db9e295efdb6dbfc5c07f337a"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/README.md",
+      "bytes": 1734,
+      "sha256": "e2f653d6577ea632b0ed419cfec397cf6adea5ac577819f9159ea72b1e62081d"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "c41d9327cdab7fb7194c0e6efabdc9dfb7129a39dc922580bf614f28724248c9"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/arduino_upload.txt",
+      "bytes": 1008,
+      "sha256": "1b84e4ffcc0d913b45212d1521a3af6ec847c661af829b208002c2fded6ba752"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/coo_300_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "dc5f3643b39c401e46e2af427d8579af9cd4331f6707904a3f450d855c75595d"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/measurement.json",
+      "bytes": 2871,
+      "sha256": "c2b6bf29704bfbec34d8c806553f335eeccdef2c6cae885d790cdeb289c35c07"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/serial_info.txt",
+      "bytes": 809,
+      "sha256": "743682108f8842146d580ca1ad9ada724ef413a9f50aeb2da0718f75a2058c2e"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/coo/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "b9c83f22b6b6cbfffc3121f7c804743e1f8ddb9d7f2b343c5eaf424122616028"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "d1b9e68b6d700e1f51de3382e104d0f208e2db6e93555e4045aaf03ea451a973"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/arduino_upload.txt",
+      "bytes": 1008,
+      "sha256": "0bcaf564fca13f594371423cda3ed81c4a9c50407b1409c58b7c87409adaeb6e"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/csr_300_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "dc5f3643b39c401e46e2af427d8579af9cd4331f6707904a3f450d855c75595d"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/measurement.json",
+      "bytes": 2871,
+      "sha256": "4a2fd16306295c27d504d2001ff05fe7f739dad8e466b4c9e0475e371b4078c0"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/serial_info.txt",
+      "bytes": 809,
+      "sha256": "1a12b5d38e049ddc1bd134639a72fa0d3c533e998bb237f142e32449c5acb387"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/csr/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "b9b18ee20a63536bf50dc51578e81ba5833533ed1150af06bc8d2552fd667ce9"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/results.csv",
+      "bytes": 299,
+      "sha256": "1b3449d203328b8794c65c7d773021287f505bb6ae375df6a2019d3048c23acf"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_154409_JST/results.json",
+      "bytes": 6667,
+      "sha256": "fede6fe96adca65758721710c1aec82612f41419b3764a89a87ec0c295f84a61"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 854,
+      "sha256": "53d54a2f2d4dd029085aaf10ccb8c0391455b0ea9d495350de19c0e6a53818b0"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/model_parameters.h",
+      "bytes": 1352799,
+      "sha256": "bb87b8a46a946a612667fe25923d1d1c6e6a725523482ddf7faefe7dfe609b91"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/model_state.pt",
+      "bytes": 372501,
+      "sha256": "803e978511ee584820dada9dd4b603166dcb19484c2171a1ea9d318e7c194b69"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/train_300_300.py",
+      "bytes": 3250,
+      "sha256": "e2cf2323d5cfefc6179be22f9f2d98a1dfed73262c5e9ddf6c7e22848de638da"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/train_L1_normalization_300_300.ipynb",
+      "bytes": 25493,
+      "sha256": "5bfd53a112b172410fbfe2213db60ebf356850497d31df515d5be6ea985e803b"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/training_log.txt",
+      "bytes": 9199,
+      "sha256": "603f6f8cfdae7c133e8edf6e989c5efd377f116c213e4262a64c39532dbe24d1"
+    },
+    {
+      "path": "実験/train_python/学習/300_300/training_report.json",
+      "bytes": 1296,
+      "sha256": "61832a2704ac6a678c19d100df632779abe94f8cf0803d051192c37fe527c894"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/README.md",
+      "bytes": 1028,
+      "sha256": "2a69c997b2dda1ee7d01f94ce063d605a9f702e4f0ff7b4b59a610093de17912"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1474,
+      "sha256": "b9803d942dc030850afb26ee40c128da0caa04a5e076fdaa8e29a955cf5bd33b"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5442,
+      "sha256": "39654da547517520f7785dbf135b39427f7ab983e51279ed665d2f753bdb351c"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 38912,
+      "sha256": "21f3b58e016a32c6a9b34a54fd13d5aa10b9ad80ac8e5622802fd44ec20e18c8"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 41704,
+      "sha256": "8c8171c1acbdc9b512dcdd4125d43cd464d187303aead8413ed53e19584c63e4"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/README.md",
+      "bytes": 1734,
+      "sha256": "382453652efd08e5c7b5a27e713ae3756e829021e01549da11f5109df1fd7583"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "9a656d0c0f1cf2fb8b0edc78ddc76fbdea786de7083f1d0fa161c8840a98b02e"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload.txt",
+      "bytes": 2572,
+      "sha256": "8c58bebecf589b548d51b546f5667d4258e459623d8595817e3fc5305e96485f"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload_attempt_1.txt",
+      "bytes": 93,
+      "sha256": "d3e445834d44eff9d8a8cb73d943fbc453d716326912a5bd4d14267369218f44"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload_attempt_2.txt",
+      "bytes": 460,
+      "sha256": "beb9289aee29449d0d9890b7edad0d403a010f71cd77c6725be56db2458d21b2"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload_attempt_3.txt",
+      "bytes": 460,
+      "sha256": "beb9289aee29449d0d9890b7edad0d403a010f71cd77c6725be56db2458d21b2"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload_attempt_4.txt",
+      "bytes": 460,
+      "sha256": "beb9289aee29449d0d9890b7edad0d403a010f71cd77c6725be56db2458d21b2"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2572,
+      "sha256": "8c58bebecf589b548d51b546f5667d4258e459623d8595817e3fc5305e96485f"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/coo_400_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "1efcf64c851675ed28f13c13664b9c7c94cb8861b9153da49a06f409154c773d"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/measurement.json",
+      "bytes": 2870,
+      "sha256": "d74d4b742cde89e86fc5deb408b8c3b9cd8f9b81b7e3bcff7ca6debcb3f8c7d4"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/serial_info.txt",
+      "bytes": 809,
+      "sha256": "e46e1f786d390f9ec65a4fe6d6d1e52a49215d78c861d14c44fd42dfc28cb700"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/coo/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "a5635ff8f106d5975bf4487d4cf223ee0bb4437d0a93d82dde838b648101a40a"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "f925553ce5f9c3002c851e110ffc8b9e00ddc1360055c7d8f57f396f9b1eef13"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/arduino_upload.txt",
+      "bytes": 2572,
+      "sha256": "0a3a073b3c4b71f53d482927519730d167f85b0d34554f30caf98e0c93fa14be"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2572,
+      "sha256": "0a3a073b3c4b71f53d482927519730d167f85b0d34554f30caf98e0c93fa14be"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/csr_400_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "1efcf64c851675ed28f13c13664b9c7c94cb8861b9153da49a06f409154c773d"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/measurement.json",
+      "bytes": 2872,
+      "sha256": "c2c91710baa3aa7a0f783703b50123e122144da33e2ea26c53e579b358ab5d2b"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/serial_info.txt",
+      "bytes": 809,
+      "sha256": "daf40b385aa8f0b31a5db565a4f7b762614f107218153146f718540795c69d65"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/csr/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "b780297ec41e6c85b28f8b07579894bf152a9870b9deb6c133acc2a82ad31623"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/results.csv",
+      "bytes": 299,
+      "sha256": "ed20e11bf405a5b6ed3ddaececfa8549ad35b27db47ef53b993c3f00eba5f971"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_161333_JST/results.json",
+      "bytes": 6667,
+      "sha256": "555be48afe4f8c73dbf21c97121a79b323ed41a532b9b8a03d815f04a891b9b6"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 854,
+      "sha256": "3d12077221c01bcba233193305055b831ed20566313d7667e702331995af6e0e"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/model_parameters.h",
+      "bytes": 2389652,
+      "sha256": "2ebf5229e6e78b83669ec3f926f8e0e0ca60a3e7f65619a078006c45e6a58137"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/model_state.pt",
+      "bytes": 655573,
+      "sha256": "aeb62df427b5096e53b8d2c752c8dab9a1e8dd4aed1689added644fa72e8810d"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/train_400_400.py",
+      "bytes": 3250,
+      "sha256": "938a5a7a3176f67835c69ab12dbc4366dc36352825882a9a458cd668a72cbf9a"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/train_L1_normalization_400_400.ipynb",
+      "bytes": 25496,
+      "sha256": "4424d7c132bb4d669d33cbde04ab150c4cf4faf7c1cc6ce5f63d676777f226b9"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/training_log.txt",
+      "bytes": 9202,
+      "sha256": "f1106667e37698c73fc34077496551a9efc097b7a92a51625f5328713b421120"
+    },
+    {
+      "path": "実験/train_python/学習/400_400/training_report.json",
+      "bytes": 1294,
+      "sha256": "bea3bb81266d77fc4c9e160af1660332cb22320bd421fb5f7153a2e96892d526"
+    },
+    {
+      "path": "実験/train_python/学習/40_40/40_40.ppm",
+      "bytes": 113,
+      "sha256": "77feb40b0c0f7ac653076dc3ba43e711732a27c9e81ce2753c78c1cb16a2fe9e"
+    },
+    {
+      "path": "実験/train_python/学習/40_40/model_parameters.h",
+      "bytes": 27922,
+      "sha256": "96eb1f47861e6274e79fa48358fa51ec245466e9c7a1bcc6b674ee8cb01b31b2"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/README.md",
+      "bytes": 1028,
+      "sha256": "b23adbddfd0dbc39b9ca2c64c76ef6256a27187a09d453772fb5e090c9cb02b8"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1477,
+      "sha256": "1ee3c2c46550865f0188d84cc8d6251ea0277dad5f869a6cb9a6e4790fb2906e"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5444,
+      "sha256": "25818501ddbbe76641c276e27bdd151db463bd24bd768ebcf1f3e48ad72d36e7"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 46586,
+      "sha256": "641527b6519f75c2fb9760e7f2d77b4a07a04ae9cc613c142bcb83a5ed283d36"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 50408,
+      "sha256": "38412a189304f0ef4698a9bba50014064644db4d516fa4708fedde70ae82f466"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/README.md",
+      "bytes": 1886,
+      "sha256": "f11ccf2ddff01f999c264f37f5d2d5c8b69d4ad8ddfec4f73fc1bbb38b81beb8"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "c4ba9386811d18d049e81421e45100ea62b1bffef19494a8ff5171eed1e3db1f"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/arduino_upload.txt",
+      "bytes": 2710,
+      "sha256": "ad928b1941c37b9b82051343ce56fbfdebd18f10235d133cd5f12189e0041bec"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2710,
+      "sha256": "ad928b1941c37b9b82051343ce56fbfdebd18f10235d133cd5f12189e0041bec"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/coo_500_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "beaaef6440d3dad64375eb0bfe0ad26a802de13a905c3a797cec7898dbd14cd1"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/measurement.json",
+      "bytes": 2874,
+      "sha256": "d718edf15c9825245f5dc1f4bbba300e58328718d6f6033dbb56924026ab4f2a"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/serial_info.txt",
+      "bytes": 811,
+      "sha256": "71caf42b767257a5b5ef9e40e0d6c8bfd5b1a4f039d18d7a138f30ffe9ea6f96"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/coo/serial_measurement.txt",
+      "bytes": 1188,
+      "sha256": "b3459b57c6f95d412c32b6a096ea4152e6b0de1ab5a2f293a7647253b45e4633"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "3a70de75368497b914d01849a64aa9a5cd3e2b90b2e09181c4202f3947582284"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/arduino_upload.txt",
+      "bytes": 2710,
+      "sha256": "f03699b4373f12dd88fdcd3c393428e0399557d9c607a3db3c40c9da97e36312"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2710,
+      "sha256": "f03699b4373f12dd88fdcd3c393428e0399557d9c607a3db3c40c9da97e36312"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/csr_500_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "beaaef6440d3dad64375eb0bfe0ad26a802de13a905c3a797cec7898dbd14cd1"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/measurement.json",
+      "bytes": 2870,
+      "sha256": "beb88372fe44cddbdb9bfa5309c51c448aff8ed672c593155b02edb2c05aac13"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/serial_info.txt",
+      "bytes": 811,
+      "sha256": "0fb1d30db451bf6e89d4542d2fd4b3e86c3e6a0b5c64310fbefeaa87200d08c1"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/csr/serial_measurement.txt",
+      "bytes": 1188,
+      "sha256": "9ae5319d4ee91d8e6258841f99170e43178c12941ba37105cc0ab96d86d48e27"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/results.csv",
+      "bytes": 303,
+      "sha256": "b8d23b809afae20e2673a14c8e66eb46a850316bf5cdb6ff7dfeedf4378a6327"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_162802_JST/results.json",
+      "bytes": 6669,
+      "sha256": "3c2c3f94f85b33af60db740628a16dbceab5aff0e44d132dbce7f8d48e5ecd7e"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 856,
+      "sha256": "cc86579377075b6a50a5e60295a3cd635bede0ff28f389181f7ad1c00dffcc7b"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/model_parameters.h",
+      "bytes": 3718532,
+      "sha256": "02b938f646eb1f6aa5f44e5cacd08d2446512847e00a12f7ab3ec2bfa9abd654"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/model_state.pt",
+      "bytes": 1018901,
+      "sha256": "a0230139c1980dcc0728e1d7db32af617bf2a590ca442086d3d6e5ab43b01fc1"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/train_500_500.py",
+      "bytes": 3250,
+      "sha256": "2adaa75585f4b837c4fdf83a9910d9fc300ff81714722b9e3f9d6b6dc4ca1d63"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/train_L1_normalization_500_500.ipynb",
+      "bytes": 25497,
+      "sha256": "d6c9bacda7ca2001763b2749868f516fb863ab4d6e47f3b7fe5d786db1300903"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/training_log.txt",
+      "bytes": 9203,
+      "sha256": "c0e2f26e1e5b21c46305340d8bfe5f94ad50eed359cb307692ec750d650c9b7e"
+    },
+    {
+      "path": "実験/train_python/学習/500_500/training_report.json",
+      "bytes": 1294,
+      "sha256": "c205e89908b205307db8d7b70b81de41ec48588e33fbf7a7eebe820c5a8b72de"
+    },
+    {
+      "path": "実験/train_python/学習/50_50/50_50.ppm",
+      "bytes": 108,
+      "sha256": "6616c40b48c7d5b4ebc44c366caefc1c3b7dd2092f9a53bc4c2efc4c5f740325"
+    },
+    {
+      "path": "実験/train_python/学習/50_50/model_parameters.h",
+      "bytes": 42037,
+      "sha256": "41706b637522d947df345aec6f029df6df2aed7b4c2ef9d7b1f623b32fba3a89"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/README.md",
+      "bytes": 1028,
+      "sha256": "4ec12c4be514fef88212fdbe80843211cbb08ebb4a9d349b1c52e730a8a328a6"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1477,
+      "sha256": "1187790bf810a180f839d1b09b0d4c46868f01c94b7976b48d4e807c7fe3a1f4"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5440,
+      "sha256": "8c03c6e90c6e3e0ce97734a7427d35d4a38c91035386edeca1173c8f7deaf47a"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 55336,
+      "sha256": "42a83aabc69af9a53560eb8ac69bc8782e86ebb935b6acc7772af83366715a21"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 59656,
+      "sha256": "05ea59fc667560bb51e0c6748466ce4f119b8222e86874db39d3f6a301d48f63"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/README.md",
+      "bytes": 1889,
+      "sha256": "67ac2f574060bd0ae93cef3f0c601cf1eb1bab8318933a569b65af670032cb88"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "6af92424a8ed6d6c0bdefb568faa318512a6f253d9de31e81b93a9a51a13c31e"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/arduino_upload.txt",
+      "bytes": 2710,
+      "sha256": "c4d4c54261d4b6c8a16bc2dfdb4d0d267e83b815906c3d745e38b836b1b2f315"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2710,
+      "sha256": "c4d4c54261d4b6c8a16bc2dfdb4d0d267e83b815906c3d745e38b836b1b2f315"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/coo_600_t0p02.ppm",
+      "bytes": 107,
+      "sha256": "1c2c032b7502145e1cf550ad7fd1a3d32eae1f2bcad4b81e14f80bedeae8eab1"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/measurement.json",
+      "bytes": 2873,
+      "sha256": "15e6664f022663432e84d5afbda5360c6296388e5fb2f1ee3c3d2a5b27de4d9c"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/serial_info.txt",
+      "bytes": 811,
+      "sha256": "252cad2915162e0febb2cd78048871af87388f88042c99993e0d278eb29eddf5"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/coo/serial_measurement.txt",
+      "bytes": 1187,
+      "sha256": "2d314136263ef97c379a1e2df264885abedb1591b442d3175885a9dfb92a933c"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "278d123934f392f4fec17663a9807dcb9d0ddc3c65a2e1f5cd542b9c78d9e2fd"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "e645719a0796d69d6bd712484b7c469adbd56daa75fa421817a87fd85c35d666"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "e645719a0796d69d6bd712484b7c469adbd56daa75fa421817a87fd85c35d666"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/csr_600_t0p02.ppm",
+      "bytes": 107,
+      "sha256": "1c2c032b7502145e1cf550ad7fd1a3d32eae1f2bcad4b81e14f80bedeae8eab1"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/measurement.json",
+      "bytes": 2884,
+      "sha256": "812609a30bc394759b2df904140f1e739b72057ea4b2c2bbb77c8a3c8e065c62"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/serial_info.txt",
+      "bytes": 811,
+      "sha256": "c8a45787e32f1415df0be6d3adc5bfc23972ed5ac0c5a47b9747ae58ba3bf4f6"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/csr/serial_measurement.txt",
+      "bytes": 1198,
+      "sha256": "d4ef2376952cedfbc3ffec8d34352402a636586878ccd7e9259ada805f3865be"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/results.csv",
+      "bytes": 305,
+      "sha256": "d55d45a96d2f6b81158c753fe10cc8d31274a869f9329a1191c1cb13825164c9"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_163409_JST/results.json",
+      "bytes": 6682,
+      "sha256": "f10bf2edf5a84f2873da16f7d5ed72857fe89f8fa8873516ebf4e61ff5c38ebe"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 856,
+      "sha256": "68d20facc9ad7377170eea42c8daeb3f04a644583511d33d71cbbf152bf73c39"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/model_parameters.h",
+      "bytes": 5339585,
+      "sha256": "93571d96b8e6b553243eee39796b133ffcf0075f120466d6420d715df3896331"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/model_state.pt",
+      "bytes": 1462101,
+      "sha256": "942b441e250dda7cb83832d61ab68639c950b90ed403aef38133a7aac6d752ed"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/train_600_600.py",
+      "bytes": 3250,
+      "sha256": "105e23bcd59199efb3e7b76790ff17474c6e036b27aa17b93154fb8dff065a24"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/train_L1_normalization_600_600.ipynb",
+      "bytes": 25599,
+      "sha256": "1e510b17f7d6e6089e44add7169b829c3ce14a6ef78904783b0db4de6d210329"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/training_log.txt",
+      "bytes": 9305,
+      "sha256": "01a836cd4ca81c42741b97329951f1b3f371b95786c59969178175223bc4cd7c"
+    },
+    {
+      "path": "実験/train_python/学習/600_600/training_report.json",
+      "bytes": 1296,
+      "sha256": "13d55c0eb75ed689c31ef3fc837a4fafc2612e13e97b512a0adfb0e6723bb5aa"
+    },
+    {
+      "path": "実験/train_python/学習/60_60/60_60.ppm",
+      "bytes": 108,
+      "sha256": "699e476db1cf3d2ef7f5d43eb6b034b446ffb47ade8e8b0799cf59ade938b3f8"
+    },
+    {
+      "path": "実験/train_python/学習/60_60/model_parameters.h",
+      "bytes": 59443,
+      "sha256": "1f57d9ac8f133b8aa1db0147bfd9125057b5704862621d288ac765cb90bea516"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/README.md",
+      "bytes": 1193,
+      "sha256": "f2eccfa020700638b3467dfba82799115f71b6f07cc8a18d29ec285e268d7062"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/README.md",
+      "bytes": 1479,
+      "sha256": "df53674a65aaf5dce4bd4d9e09fd463032a7bcf1e62ef3472289ca080eda76fd"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/compression_report.json",
+      "bytes": 5487,
+      "sha256": "0aa29b38b75722177d17663354a4eee1289c0b93d0cfb00a5c6f891a6231ea19"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/coo/model_parameters.h",
+      "bytes": 135152,
+      "sha256": "c4d6c8d7a77d29c12fee10f385d0a827ae6a267bbdacfc1c541c4ef3e9aa9f57"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/csr/model_parameters.h",
+      "bytes": 127923,
+      "sha256": "483d378479246e155995a33bdc11c03a06555b5cb12990478a9bb75c9c2aeb99"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_172111_JST/README.md",
+      "bytes": 648,
+      "sha256": "8fd9a04deb310f8500f867fe0b4d04a6ef1f5e6299f345b95e440e5c87411948"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_172111_JST/coo/arduino_build.txt",
+      "bytes": 954,
+      "sha256": "a2ef3e8b3bea14276cecc9f039b785e17364b0b15f064e5bc4e46bd8f83c0a73"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_172111_JST/coo/memory_error.json",
+      "bytes": 663,
+      "sha256": "f219650d3872d9c03ff06939190cbefbae89554ce392aa6c4b45a224f28fdc58"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/measurements/2026-11-06_172111_JST/results.json",
+      "bytes": 663,
+      "sha256": "f219650d3872d9c03ff06939190cbefbae89554ce392aa6c4b45a224f28fdc58"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p005_t2_0p005/validation_report.json",
+      "bytes": 717,
+      "sha256": "5ba074cbe9e71e5cc26c546fb5ffa8e3fad7c9234158179e317ab0cf554292c0"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/README.md",
+      "bytes": 1477,
+      "sha256": "7c6f74d31936879698fba79f27fa39972cb7c447b7aef68cae3c82cdf291771e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/compression_report.json",
+      "bytes": 5453,
+      "sha256": "28131b69672c4bb867c67c5671bf0095cb41ad5ff2026d14a17b7fcf91644b99"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/coo/model_parameters.h",
+      "bytes": 63536,
+      "sha256": "480981d520a9ca70fde9b82c8a7b38cfe8aacd9707780f37ca7147051833a6eb"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/csr/model_parameters.h",
+      "bytes": 68790,
+      "sha256": "b64c90f4e1f448c504a88a8a406df927dbc0022ac0b9112813e6352cbd369e2f"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/README.md",
+      "bytes": 1127,
+      "sha256": "f4f6802de1ed74a7d6fb584af6d4b17f063d2f47928e668d4ead774a92eaf168"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "483745fd33a1e44e075bb477dec5e2399828eab4b14c4f306d9e0d1c5cde0d59"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "3f1d83cdef4e36ea30e1e4d43bb075603c95b3dc4136ba75222a3fb7539191dc"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "3f1d83cdef4e36ea30e1e4d43bb075603c95b3dc4136ba75222a3fb7539191dc"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/coo_700_t0p01.ppm",
+      "bytes": 109,
+      "sha256": "e2a67b1ef723704a178a58154f4329b40be04c5591ecc6d6cc404086f3ceadc5"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/measurement.json",
+      "bytes": 2812,
+      "sha256": "ffbff5b37bedab30d245bbe134b7769815757bb030d5e3ce3bc17c5257aed705"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/memory_budget.json",
+      "bytes": 141,
+      "sha256": "8bc3a7e27cf20a65088e2953fdaa98a50c551d66c9db107f8af5ed7208fa058e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/scanner_coo_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "bc135048ca24411ca30bf161aa1328fb8383a7a9784abe30c1e947859960fc01"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/serial_info.txt",
+      "bytes": 811,
+      "sha256": "dc6a5aef76d18a1e033fb1057be530ca1d18495f3372655b1c6ac1f26acefcba"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/coo/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "f42886a8f2ea5187eb174bd339f3ec1f6b655d0c0bd986f3b3044d8c336f0dcf"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "d84f0b270209469433cc41dea76c6efe303c09b4027e4c3ff32c37336d620ddc"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "0ebc68bb3710e017188f513353e89c8e2be2df96811a05666a841a407f3ed17e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "0ebc68bb3710e017188f513353e89c8e2be2df96811a05666a841a407f3ed17e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/csr_700_t0p01.ppm",
+      "bytes": 109,
+      "sha256": "e2a67b1ef723704a178a58154f4329b40be04c5591ecc6d6cc404086f3ceadc5"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/measurement.json",
+      "bytes": 2813,
+      "sha256": "cdbc4a11d9ba2a945cf0aaeda847656e3e383f4e496132be85366f73104ba209"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/memory_budget.json",
+      "bytes": 141,
+      "sha256": "32a767600644ec92e363c81f7938af95b68eaac76b37e6c4ab6437ce7b789ec0"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/scanner_csr_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "827a3cd61754cbc2902f911a9a43f9ba724b12a32bb42ae7453ae8c79501e999"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/serial_info.txt",
+      "bytes": 811,
+      "sha256": "d7f83f6182391363ae1bc703ba3acb18a985ade31ef509015aa6e2c9de289e86"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/csr/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "a64c0b175aa6f84a86bdf903d8d8dd716ab424328ff32997f1dc2083da92d8d1"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/measurements/2026-11-06_172111_JST/results.json",
+      "bytes": 6542,
+      "sha256": "20ae43a17fd10ebabd0a4c1a63d92b974a2dc4dc69b7f2018cf12aa5c72ba8e3"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p01_t2_0p01/validation_report.json",
+      "bytes": 715,
+      "sha256": "6debc899603fcb30e57e80567bcde0f2af2d22cf42a4db45f8f9736697cfe1f3"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1477,
+      "sha256": "a3493942873f2eac405af9395f77061cff8dabda3c24a63f230e63e125733508"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5453,
+      "sha256": "0ab7dd1c6f5abecfd94137a63a87dac4331265be4530da448992d0a80bfa24a5"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 63371,
+      "sha256": "bff5d8958e73b68926cb5b09caf668230d1fa3e4e2586eeda827c00ab0ea9acf"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 68659,
+      "sha256": "2ea50578f4209ca2c55f5630e3acd2b9507a715540f39b750757dd2c9efae270"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/README.md",
+      "bytes": 1888,
+      "sha256": "8767138993b1a9b7e40aa6f49dec029055f9d2fd63737ad494e628e8485119d4"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "3a0ad501883a150ba70d703cdc341c30fe1ead6089470790b1c26b0b7cab0fdc"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "fc63a17e34914beb10ed427498a07c213077fb71eb11463e815116f8619894ef"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "fc63a17e34914beb10ed427498a07c213077fb71eb11463e815116f8619894ef"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/coo_700_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "5942520814adc2b3af713a82e1492d028d4b538fa25574b93876339a26a7ce04"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/measurement.json",
+      "bytes": 2884,
+      "sha256": "fc69e43b6b0b039a73bfcb927f8d737ee7cadab8035b0ab38eebd06555f0f37c"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/memory_budget.json",
+      "bytes": 337,
+      "sha256": "f9cd4c596af071bcb8a5f9d9a89057493ca5053e11afee2a258ab9c8c7382712"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/scanner_coo_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "bc135048ca24411ca30bf161aa1328fb8383a7a9784abe30c1e947859960fc01"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/serial_info.txt",
+      "bytes": 811,
+      "sha256": "8e526deba590ead361915c1b759db78b782c1f631023c036627be435d53cc643"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/coo/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "907c816665cf492bf5ee847108ac88b5b798fa71acf8d7f1404b34c2c219c632"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "6d49d45c1d175f00a244b3fbd546485b72a7420e93f4f6bc30f69ebe5a3b2865"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "b1c6b49fb776f10b6f9f52eccf44dd375f5931ce1f135468bda450df9ffceccd"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "b1c6b49fb776f10b6f9f52eccf44dd375f5931ce1f135468bda450df9ffceccd"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/csr_700_t0p02.ppm",
+      "bytes": 109,
+      "sha256": "5942520814adc2b3af713a82e1492d028d4b538fa25574b93876339a26a7ce04"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/measurement.json",
+      "bytes": 2884,
+      "sha256": "12b390cb045b18c2c5d55c2d3fde7cb63a02da0f4b035e346d28c909a19a969c"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/memory_budget.json",
+      "bytes": 337,
+      "sha256": "95f799b62a693535192327d8747fb895a4d94308fc5980e8909e04695f837df8"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/scanner_csr_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "827a3cd61754cbc2902f911a9a43f9ba724b12a32bb42ae7453ae8c79501e999"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/serial_info.txt",
+      "bytes": 811,
+      "sha256": "9b78ff3e98063e5262445fd4e27c0b500b16ca5f06300b5df832adf854cd6d8d"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/csr/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "89c0369f3e2995ea9bbf0588036cf31784ce6a7b801075d61abeec1e37723aa3"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/results.csv",
+      "bytes": 304,
+      "sha256": "8b6cc68aebd2f87cb59a9a6dfc9f24cc99a967f1c3e3d6bee5707845d384eaa1"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165736_JST/results.json",
+      "bytes": 6693,
+      "sha256": "8432c33440cd2cb24d404dd75d1b8b8b3e165f0ece97fb4bdb55fbe2bb66c227"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 856,
+      "sha256": "098a2bdef4f9a756bbe6f6287f2e07faeb8d142d97ca63a6cd044e578f094b73"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/README.md",
+      "bytes": 1477,
+      "sha256": "0eeab225110c66dff8b03e1e9160d04dd1929294ab76714f5fd95c81d358c49b"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/compression_report.json",
+      "bytes": 5452,
+      "sha256": "aa502184bbaf30936a4ab14b05631d26f96bfef87bdbec1835d5e141190a38ab"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/coo/model_parameters.h",
+      "bytes": 63272,
+      "sha256": "d2d62d606d14820e57a869a733923bfeaca7de72c84627a274244de37c189eb8"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/csr/model_parameters.h",
+      "bytes": 68580,
+      "sha256": "ca21bf870f2a1ccb94e7df6a03113d5095fbeb136889cd5be71b296501e28ed3"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/README.md",
+      "bytes": 1127,
+      "sha256": "304cddd4a452d704749ed31525fe040c17caac9f9018c1707c851fa8919a0e47"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "51a537ddf9926c38e696341f8fedcdaac37fc020c9c8a018241d5a48ee727aa5"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "530555bcc456f5420bd761637c5d503355c3226611b855b395327f9bfe83bc97"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "530555bcc456f5420bd761637c5d503355c3226611b855b395327f9bfe83bc97"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/coo_700_t0p03.ppm",
+      "bytes": 109,
+      "sha256": "abbfe534552f887fe94239a0922ca5ffddbcd99063c131fcca838494ebb1d1dd"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/measurement.json",
+      "bytes": 2815,
+      "sha256": "cffaa5f91b828c8df3a3220762ecbfe9e403ae5efc77418e5d80b4818554765f"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/memory_budget.json",
+      "bytes": 141,
+      "sha256": "232027c4a26849e868f66acb235865b60453b6b1c8d0df9d74cefc9b600e818e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/scanner_coo_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "bc135048ca24411ca30bf161aa1328fb8383a7a9784abe30c1e947859960fc01"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/serial_info.txt",
+      "bytes": 811,
+      "sha256": "6738fae3ef8b2541da8e680ca226157c052eacbcc1ded06d3fbd363a09c781b2"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/coo/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "7c9c815c6d079c2040f67cf3c6a7d3809088c415b9870da2bf88c426b61a1ed6"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/arduino_build.txt",
+      "bytes": 204,
+      "sha256": "d05c0d0ab4067cb0d22647fd05cd9392305d919b4443391c7aeb36fe311e2d3c"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/arduino_upload.txt",
+      "bytes": 2848,
+      "sha256": "916c40fa23c2bb2220b6cba2f85de305f6de5b68d34899eed00ee95bd018a19c"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/arduino_upload_delayed_1.txt",
+      "bytes": 2848,
+      "sha256": "916c40fa23c2bb2220b6cba2f85de305f6de5b68d34899eed00ee95bd018a19c"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/csr_700_t0p03.ppm",
+      "bytes": 109,
+      "sha256": "abbfe534552f887fe94239a0922ca5ffddbcd99063c131fcca838494ebb1d1dd"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/measurement.json",
+      "bytes": 2815,
+      "sha256": "a2d232a7d58235e6331c352e1326d9e5b63891199afab456cdf6c3cc462534c6"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/memory_budget.json",
+      "bytes": 141,
+      "sha256": "fa0d2f6134132f72e170916081f5bbe858c8a51056c3f74e4b7e0738d6b00966"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/scanner_csr_700.ino.cpp.su",
+      "bytes": 743,
+      "sha256": "827a3cd61754cbc2902f911a9a43f9ba724b12a32bb42ae7453ae8c79501e999"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/serial_info.txt",
+      "bytes": 811,
+      "sha256": "18f8621648674eef90c80682955d8a2a3022f4a0a2084fecf05309edf218e065"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/csr/serial_measurement.txt",
+      "bytes": 1200,
+      "sha256": "0297c8c956d9f068dee6a7153cf59cbe578afc714038beaaa3a0589df60d6b58"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/measurements/2026-11-06_172111_JST/results.json",
+      "bytes": 6547,
+      "sha256": "d0b5b33497bebe089191bac191f8e4c483fc453ecb801d3ae1bc99479a4ce1ff"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/compressed_t1_0p03_t2_0p03/validation_report.json",
+      "bytes": 715,
+      "sha256": "ba1238414431239ea2083e2669890ede448389232b71922e893e73284b58d252"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/measurement_results_700_700.csv",
+      "bytes": 1508,
+      "sha256": "d9464becdc2f5db821b85b138078a611dc9b983dcc3bf5c6c6d7245c4b394faf"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/model_parameters.h",
+      "bytes": 7255868,
+      "sha256": "d41a63cf6046a6df913f5d4f6a896f310428cb2fc019868904f869a426e0a731"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/model_state.pt",
+      "bytes": 1985301,
+      "sha256": "0d206517b422bd5fa3bccdfd5cb83c7d032e0a6e201c003de5a1dc742210711f"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/train_700_700.py",
+      "bytes": 3250,
+      "sha256": "3d2b012a3f487931a61451ddd6fc6461238a32b013db82ccc56fee875550a8f3"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/train_L1_normalization_700_700.ipynb",
+      "bytes": 25502,
+      "sha256": "3c6426c4cc83d83b006ab585d92a485de44480c57000d81fe028d95e814b030e"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/training_log.txt",
+      "bytes": 9208,
+      "sha256": "1ddbaff03387e407eb56c0e4ec18e3a73ac31ba7d0987dfb98f75efe13c2bb61"
+    },
+    {
+      "path": "実験/train_python/学習/700_700/training_report.json",
+      "bytes": 1294,
+      "sha256": "78545f26bdd291cb9218256917c8b52a03f12977f10ae6cf0f2f1c5342c6b684"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/70_70.ppm",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/README.md",
+      "bytes": 1476,
+      "sha256": "f365a0b828b7f4955ca8793d4cae21998499384fffa10b84311a4dd6906c21c1"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/compression_report.json",
+      "bytes": 5407,
+      "sha256": "073d497ada7ee893b508f1b0adf96a53f9fc9b28dcabea57d6385b81d565c413"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "18d17bd8039f75caa91411841c10b0e5bc0db074d8bbee439fcde13d2ed3f593"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/coo/model_parameters.h",
+      "bytes": 10478,
+      "sha256": "b320cc7563d2b4d64f6b6c66bc3fdfd1f7b3501c76a4724f65fdcf7c938de7f4"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "05df190c00c7203ea78495826be587d05b06ea104197906c466c8dfdca76e3b1"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/csr/model_parameters.h",
+      "bytes": 10563,
+      "sha256": "e8c7f9dab73086b96ca5a8f99b244b56cd71c7c2401c5775e8f28fef4df61e8b"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p005_t2_0p005/validation_report.json",
+      "bytes": 1457,
+      "sha256": "8780f3dfb382309b078d5885920ec7119f589f06a824da6f77e067832ba04a50"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/README.md",
+      "bytes": 1469,
+      "sha256": "e3b9150a4e62637615c9997de71b0d318bd22c9992164c1653391c9364dfd566"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/compression_report.json",
+      "bytes": 5400,
+      "sha256": "745397707a837313eb92b3bf2371d69bffeca7dd74023a9697526b1031f81b85"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/coo/coo_70.ppm",
+      "bytes": 107,
+      "sha256": "0c941e050a597ab75b2dba23e4e726e944c33d43bf6e28fc2ad4761f07824372"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/coo/model_parameters.h",
+      "bytes": 10187,
+      "sha256": "d389fc55dd1f305d16e3ddfa7b929383a20dcd86dd9327954f5765c736cd36e8"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/csr/csr_70.ppm",
+      "bytes": 107,
+      "sha256": "0c941e050a597ab75b2dba23e4e726e944c33d43bf6e28fc2ad4761f07824372"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p01_t2_0p01/csr/model_parameters.h",
+      "bytes": 10318,
+      "sha256": "a291d3a2869375ecf9cb17779f9834c590ffd7eef833e02fb4329b3f51df4cbc"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1472,
+      "sha256": "31fcd8bbaa8e708828c42cc20ecc4198e2b3674e0c81967ce72c32665e04f709"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5402,
+      "sha256": "925837820fba27070c3e168bd4fae4a4c29075be088cb4420d0f4d551f2f4454"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "1d57697c904b555a093154deab3046ab74a70030393b3abe52935feddd2b06d1"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/coo/coo_70_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "026bb1254c0fc50a205e17d9d193bb4852eaa019a6e9ef3c2205c27227c1e230"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 10120,
+      "sha256": "ccb0ad42e190f1e3baa2ddf05de60be830db9ca9075818f194db2cb01b5162bf"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "eb446f9c38375846206e9b4b0a58a57f4f30e62d92edfe9652960251957204ae"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/csr/csr_70_t0p02.ppm",
+      "bytes": 108,
+      "sha256": "026bb1254c0fc50a205e17d9d193bb4852eaa019a6e9ef3c2205c27227c1e230"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 10261,
+      "sha256": "0a212e6b8e28aa0d4cdf765570145c7a2d85d4b6d497667bc299326cb82814ae"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/measurement_record.md",
+      "bytes": 1390,
+      "sha256": "b5e7d3663c81f5437de6f4cfdbcddf1274b9278de6c5de018f58020e62b2efec"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 1453,
+      "sha256": "ae88cb628d2ec350bd8368f2d8b219b982a76343a4afbedf259c9eaf048a876b"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/README.md",
+      "bytes": 2152,
+      "sha256": "ab9901873071a6fd7aa8bdd9e2c1b54999e1c55ea49515e98e1f53296c346f2b"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/compression_report.json",
+      "bytes": 5403,
+      "sha256": "c632ec124905a3e91ab8de3ada21d257bea577e6e4ebd40207f15c0be799b0d5"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/coo/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "59be93d9ee64f0a2585f0dac0ae2548f928ac159397b3e26e33b40f2792a0bac"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/coo/model_parameters.h",
+      "bytes": 10029,
+      "sha256": "1eceda438d28e764a6c56b5bb9ab5f2026e9b225a9592e8945b4f813dddaf9b4"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/csr/arduino_build.txt",
+      "bytes": 203,
+      "sha256": "ee6f5080dcce325221287eea289c6f19648571c1bb2a57d97a61c9d373cf976e"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/csr/model_parameters.h",
+      "bytes": 10185,
+      "sha256": "eb311fba7a2ab50ae97b379f6e83a0ea5e28815b0188e46c9828ffe27b301afe"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/compressed_t1_0p03_t2_0p03/validation_report.json",
+      "bytes": 1453,
+      "sha256": "1ceb8f37a4e993147ffe7edd9b24663837e4ed988243bb67ace77015417f05f8"
+    },
+    {
+      "path": "実験/train_python/学習/70_70/model_parameters.h",
+      "bytes": 79634,
+      "sha256": "96bf967cfafd9037c5a7ea57f6ec4fe34c01da292988d391ba96f8d6d3cc07a4"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/README.md",
+      "bytes": 1017,
+      "sha256": "4bd47f44c7ff307e84e656dd011df7ff0389a811b70ae685338985e2bae1eec8"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1477,
+      "sha256": "0272545fd56d3b73251fcd8d04007f25584597776c9882a494f79529903c369c"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5437,
+      "sha256": "b949942c1cda919dfdbb71ceac5d1c73027ab4ad646ebf5e00e02294d6f25174"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 72376,
+      "sha256": "17a5d92e951603073b55ab059a1f53e7f51063b500b97230f6b5558ad7da733f"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 78768,
+      "sha256": "dccce80a6c5e927cba34f37323c86f7140c59c61021ffcfca1d8db6bcb8bb0e0"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165244_JST/README.md",
+      "bytes": 1572,
+      "sha256": "9ee9a280181c1c1d44315a3e70e2fca99c20246ee3810da0af0a9914db04c1be"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165244_JST/coo/arduino_build.txt",
+      "bytes": 490,
+      "sha256": "65659a3be42931beeb84b427ba1b594e354318e838066528540b2c4457fb2ca2"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165244_JST/coo/memory_error.json",
+      "bytes": 703,
+      "sha256": "08295513fd01bbb7298dd192dc5a75f609cc518e8d87533782875c365928ff7f"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_165244_JST/results.json",
+      "bytes": 703,
+      "sha256": "08295513fd01bbb7298dd192dc5a75f609cc518e8d87533782875c365928ff7f"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 856,
+      "sha256": "1e7b11bcbbcddff545d6adecfdc6b8af5e3ed62c99f57fd7772b9e125cce43b4"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/model_parameters.h",
+      "bytes": 9461617,
+      "sha256": "368b7455fc02f4eae3cd31914c803e94ab696206ccbc07b12918e3b35622d024"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/model_state.pt",
+      "bytes": 2588373,
+      "sha256": "965c113eed551c6ec247c45e946e248b7dc62ffdc83fd2fa501cdb7ff9e82c51"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/train_800_800.py",
+      "bytes": 3250,
+      "sha256": "4438946c82e08a29712dc65c5011f77b23474b487b9c7caa81fba7ebaba2f264"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/train_L1_normalization_800_800.ipynb",
+      "bytes": 25804,
+      "sha256": "e70b42d064a55a2f6892db2a62226fac1895b00ca8be0bb137c1702db42b5c06"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/training_log.txt",
+      "bytes": 9510,
+      "sha256": "33e49855528477a450f03a2495c05db70dce572dc73e3ed255ee9ca2f672a8f2"
+    },
+    {
+      "path": "実験/train_python/学習/800_800/training_report.json",
+      "bytes": 1295,
+      "sha256": "fb3969986e2d0bda47023480bdac97bb6715cca3422674855a0267898a7ecb0b"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/README.md",
+      "bytes": 1017,
+      "sha256": "92bc8a437135546073060e0fe6baef8c7dd130c679984ff51be7a003022fdc73"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/README.md",
+      "bytes": 1477,
+      "sha256": "3ba115e0fe6c9a90d6e649a64fd00339a61895b02c4056ff01b740f9ec00440c"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/compression_report.json",
+      "bytes": 5455,
+      "sha256": "ac032edc92da0ecb3ffaac1cbf2b7f20fd952e1e29835846cbfe208509602c81"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/coo/model_parameters.h",
+      "bytes": 80969,
+      "sha256": "0b9c5596284d3875b7cd8147dbb50db58b87e4963ec8b246d872aedcbaed93d9"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/csr/model_parameters.h",
+      "bytes": 88001,
+      "sha256": "55ca2a5f858cc69a269e39506fb4c80ae701a4d883652ca915bd309cde7b3330"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_164736_JST/README.md",
+      "bytes": 1546,
+      "sha256": "acb285041cae6adc1cbef1262f2a3ab94df467ac30564d5b16c45948f97af9d8"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_164736_JST/coo/arduino_build.txt",
+      "bytes": 950,
+      "sha256": "604508521a1fdde8c2b788bab5658b9db9e7364afd9cfafee1d256ce8e045429"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_164736_JST/coo/memory_error.json",
+      "bytes": 677,
+      "sha256": "7d3bc5083915a217f077c4e6036fb148b38b1fb44be5a3fffb7f063b448a96b9"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/measurements/2026-11-06_164736_JST/results.json",
+      "bytes": 677,
+      "sha256": "7d3bc5083915a217f077c4e6036fb148b38b1fb44be5a3fffb7f063b448a96b9"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/compressed_t1_0p02_t2_0p02/validation_report.json",
+      "bytes": 856,
+      "sha256": "f1c2832d9fcb9edbeb79d42bae703d2d8ca69061a8b0c46a36e2cefd871035f4"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/model_parameters.h",
+      "bytes": 11961566,
+      "sha256": "238ce128c426a137df741f05b6ff824fc05d1f56127781cd7d274ca5a35754f2"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/model_state.pt",
+      "bytes": 3271701,
+      "sha256": "060ad8f2900713e22cbc340d96725b33cd9292b8b475b6bc4c2446f153897530"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/train_900_900.py",
+      "bytes": 3250,
+      "sha256": "ddcc6261bde0764e279dc7ee13d0c9aa612264dcfbab5bf911d31a24da93afeb"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/train_L1_normalization_900_900.ipynb",
+      "bytes": 25593,
+      "sha256": "421d3ae0e5ed2377e8dd83a93c9af652226322e84dcc5bdf4a850524aa3b630d"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/training_data.json",
+      "bytes": 5870,
+      "sha256": "d95c183fafeccd66c8410e5d59a931c4724da1c18795b19a75f905715f622594"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/training_log.txt",
+      "bytes": 9299,
+      "sha256": "122392c74cb03f9bff219d0fee5e7d3e92c48728ae745b0b1a68ae00c50bd6ce"
+    },
+    {
+      "path": "実験/train_python/学習/900_900/training_report.json",
+      "bytes": 1295,
+      "sha256": "2143a2f86224bebea40cd69556080fb070f498e2fa0d883443a75c604e384e12"
+    },
+    {
+      "path": "実験/圧縮版の測定方法.md",
+      "bytes": 4804,
+      "sha256": "8d5f9f092c84a3f9174da4f0f525b2d45d983e15731959454be721ec92b3677f"
+    },
+    {
+      "path": "実験/測定方法.md",
+      "bytes": 4493,
+      "sha256": "4b5f4f0446520a41af0a68cd108667205027ee5261640aec1b364e5372323257"
+    },
+    {
+      "path": "実験/測定条件.md",
+      "bytes": 5196,
+      "sha256": "aee152e29d374b4af969c2b39226ef29ba32ecfe5b929bb6378863177ca995ae"
+    },
+    {
+      "path": "実験/測定条件_100_100_t0p005.md",
+      "bytes": 3801,
+      "sha256": "866effa5585d0f6963484f211ce8790932f9b2b14332727cd925b22752835a3b"
+    },
+    {
+      "path": "実験/測定条件_200_200_t0p02.md",
+      "bytes": 1014,
+      "sha256": "55b7dd50780242f8bcd7d4649c45ae328ce5b76dbc00fff3a23cdd859f111f41"
+    },
+    {
+      "path": "実験/測定条件_300_300_t0p02.md",
+      "bytes": 1014,
+      "sha256": "48126a4dba365264dda1c150385143afc27c51c57893d17b26b86594d90311ff"
+    },
+    {
+      "path": "実験/測定条件_400_400_t0p02.md",
+      "bytes": 1014,
+      "sha256": "36a4f0454f02582810fca5762f39203ada6ad0770478586e4b01489d7a1e6e7a"
+    },
+    {
+      "path": "実験/測定条件_500_500_t0p02.md",
+      "bytes": 1014,
+      "sha256": "818d79976ad900ac08c957751e65af6b9be935b13038cb3e4f1c01847b22947c"
+    },
+    {
+      "path": "実験/測定条件_600_600_t0p02.md",
+      "bytes": 1014,
+      "sha256": "f9b1b1702f575031b6467b3519ccb73c0662ef04d9487c0f5b26f78018299cd3"
+    },
+    {
+      "path": "実験/測定条件_700_700_t0p02.md",
+      "bytes": 1014,
+      "sha256": "d14e647c91ddacd4d51b76e316c84f2b2ad3223a7a4eba5c09f266f6ec383d00"
+    },
+    {
+      "path": "実験/測定条件_700_700_閾値比較.md",
+      "bytes": 676,
+      "sha256": "006947412f7fa56807009961093e04c579ffdca7be03ff76d7daa9a19ea8b9d8"
+    },
+    {
+      "path": "実験/測定条件_800_800_t0p02.md",
+      "bytes": 923,
+      "sha256": "52e83705fb6d8ff7395cd9b3f68f7c93c544fa9309db417a1ff1e9199feab102"
+    },
+    {
+      "path": "実験/測定条件_900_900_t0p02.md",
+      "bytes": 923,
+      "sha256": "e95f3671d2a18747c020ed6f456a70c6f46b4d4a6281da83968925c3a2e8645f"
+    },
+    {
+      "path": "実験/測定結果_100_100.md",
+      "bytes": 2091,
+      "sha256": "67159596ff06adec63b3f5b3f15bacdd3d29989f4164330f1b8d96c7f09c411d"
+    },
+    {
+      "path": "実験/測定結果_200_200.md",
+      "bytes": 1857,
+      "sha256": "a76fe183889f8d3cf7657753eb63d67876e10d66c3aba595648aa434c34ce255"
+    },
+    {
+      "path": "実験/測定結果_300_300.md",
+      "bytes": 1857,
+      "sha256": "6e384f80345ba431d8149f2672ca0a41b5ee125fca89ddc8cfefc0695378d8fd"
+    },
+    {
+      "path": "実験/測定結果_400_400.md",
+      "bytes": 1857,
+      "sha256": "23e3ad8a507a7b3945d282afb13a67891e72b98b617767f83be474a705c1199d"
+    },
+    {
+      "path": "実験/測定結果_500_500.md",
+      "bytes": 2009,
+      "sha256": "a9da44e0d5e32836aafaf4088c18aea65b6890111370ee8d79b247f847378d41"
+    },
+    {
+      "path": "実験/測定結果_600_600.md",
+      "bytes": 2012,
+      "sha256": "b34cfbfe04dc4688f77cecd39cd544362c0dda93a9f67fa36b170d1d50402632"
+    },
+    {
+      "path": "実験/測定結果_700_700.md",
+      "bytes": 2011,
+      "sha256": "16e5dd714363ca3c0435adffd43de098c1e10ae6d7f6fdcdd4eb0f9154afcf66"
+    },
+    {
+      "path": "実験/測定結果_700_700_閾値比較.md",
+      "bytes": 2614,
+      "sha256": "d16221e6db0744478ed3526bad965b85b8c7f6895bd4f87ecc89ceb4dfad30cd"
+    },
+    {
+      "path": "実験/測定結果_800_800.md",
+      "bytes": 1664,
+      "sha256": "043f497b4f6a923a6111cd2fe3eb10135a9d6ffc4da03590589b2267373f6116"
+    },
+    {
+      "path": "実験/測定結果_900_900.md",
+      "bytes": 1638,
+      "sha256": "95bb18efeb1cf5c5cc1463e3f88269d2c6893b14465644339033433193e9e676"
+    },
+    {
+      "path": "実験/結果記録/2026-10-30_70_70_t0p01/実験結果_保存済み.xlsx",
+      "bytes": 9607,
+      "sha256": "6cd35a3911957cf362d586f1bab8a4be8ea44302856176d5d3033fbb0a7f834d"
+    },
+    {
+      "path": "実験/結果記録/2026-10-30_70_70_t0p01/状態.json",
+      "bytes": 1783,
+      "sha256": "aa368a2dedcd4df32d7f3756bf331d85914523fcaa4e28f645efbfc3401d2027"
+    },
+    {
+      "path": "実験/結果記録/初期実験結果.xlsx",
+      "bytes": 11810,
+      "sha256": "32ec546ccd51e072a7f51be33c201a579bfaca3bafbbd2735c932a3d2442a0fb"
+    },
+    {
+      "path": "結果/照合記録.json",
+      "bytes": 21095,
+      "sha256": "6da2e548429ba92326e0808369785ee7b1272d49dbd478851bc5fe9a01535a20"
+    }
+  ]
+}
